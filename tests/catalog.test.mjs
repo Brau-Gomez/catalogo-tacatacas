@@ -114,3 +114,59 @@ test('filterProducts filtra por búsqueda sin tildes, etiqueta y categoría', ()
   assert.equal(filterProducts(twoCats, { category: 'Mesas de Juego' }).length, 1);
   assert.equal(filterProducts(twoCats, { category: 'Todos' }).length, 4);
 });
+
+test('filterProducts indexa materials y busca sin distinguir tildes ni mayúsculas', () => {
+  const materialProducts = [
+    {
+      id: 'mat-1',
+      name: 'Modelo Clásico',
+      category: 'Taca-Tacas',
+      tags: ['Hogar'],
+      materials: 'Patas en pino cepillado y jugadores de aluminio pintado.',
+      available: true
+    },
+    {
+      id: 'mat-2',
+      name: 'Modelo Nativo',
+      category: 'Taca-Tacas',
+      tags: ['Personalizable'],
+      materials: 'Enchapado en madera nativa seleccionada (raulí o lenga).',
+      available: true
+    }
+  ];
+
+  assert.deepEqual(
+    filterProducts(materialProducts, { query: 'aluminio' }).map((p) => p.id),
+    ['mat-1']
+  );
+  assert.deepEqual(
+    filterProducts(materialProducts, { query: 'pino' }).map((p) => p.id),
+    ['mat-1']
+  );
+  assert.deepEqual(
+    filterProducts(materialProducts, { query: 'raulí' }).map((p) => p.id),
+    ['mat-2']
+  );
+  assert.deepEqual(
+    filterProducts(materialProducts, { query: 'rauli' }).map((p) => p.id),
+    ['mat-2']
+  );
+  assert.deepEqual(
+    filterProducts(materialProducts, { query: 'RAULÍ' }).map((p) => p.id),
+    ['mat-2']
+  );
+});
+
+test('getTags deduplica etiquetas sin distinguir mayúsculas ni tildes conservando el primer texto', () => {
+  const duplicateTagProducts = [
+    {
+      id: 'dup-1',
+      name: 'Modelo A',
+      category: 'Taca-Tacas',
+      tags: ['Hogar', 'hogar', 'Hógar'],
+      available: true
+    }
+  ];
+
+  assert.deepEqual(getTags(duplicateTagProducts), ['Hogar']);
+});

@@ -77,8 +77,10 @@ function collectUniqueStrings(values) {
   for (const value of values) {
     if (typeof value !== 'string') continue;
     const trimmed = value.trim();
-    if (!trimmed || seen.has(trimmed)) continue;
-    seen.add(trimmed);
+    if (!trimmed) continue;
+    const normalized = normalizeText(trimmed);
+    if (seen.has(normalized)) continue;
+    seen.add(normalized);
     result.push(trimmed);
   }
   return result;
@@ -132,6 +134,7 @@ function getSearchableText(product) {
     product.name,
     product.description,
     product.category,
+    product.materials,
     ...(Array.isArray(product.tags) ? product.tags : []),
     ...(Array.isArray(product.shortSpecs) ? product.shortSpecs : [])
   ];

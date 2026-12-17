@@ -1,4 +1,5 @@
 import {
+  normalizeText,
   formatPrice,
   buildWhatsAppUrl,
   buildProductWhatsAppMessage,
@@ -48,6 +49,9 @@ const dom = {
   modalBadge: document.getElementById('modal-badge'),
   modalTitle: document.getElementById('modal-title'),
   modalPrice: document.getElementById('modal-price'),
+  modalMeta: document.getElementById('modal-meta'),
+  modalCategory: document.getElementById('modal-category'),
+  modalTags: document.getElementById('modal-tags'),
   modalDescription: document.getElementById('modal-description'),
   modalDimensions: document.getElementById('modal-dimensions'),
   modalMaterials: document.getElementById('modal-materials'),
@@ -151,10 +155,6 @@ function renderFilters() {
     const categories = getCategories(state.availableProducts);
     renderChipList(dom.categoryChips, categories, state.category, (category) => {
       state.category = category;
-      const scopedTags = getTags(state.availableProducts, state.category);
-      if (state.tag !== ALL_FILTER && !scopedTags.includes(state.tag)) {
-        state.tag = ALL_FILTER;
-      }
       renderFilters();
       renderCatalog();
     });
@@ -164,6 +164,15 @@ function renderFilters() {
   }
 
   const tags = getTags(state.availableProducts, state.category);
+  const normalizedStateTag = normalizeText(state.tag);
+  if (
+    state.tag !== ALL_FILTER &&
+    (tags.length === 0 ||
+      !tags.some((tag) => normalizeText(tag) === normalizedStateTag))
+  ) {
+    state.tag = ALL_FILTER;
+  }
+
   dom.tagFilterGroup.hidden = tags.length === 0;
 
   if (tags.length > 0) {
@@ -206,6 +215,25 @@ function openProductModal(product) {
   dom.modalBadge.hidden = !badge;
   dom.modalTitle.textContent = name;
   dom.modalPrice.textContent = formatPrice(product.price);
+
+  const category = typeof product.category === 'string' ? product.category.trim() : '';
+  dom.modalCategory.textContent = category;
+  dom.modalCategory.hidden = !category;
+
+  clearElement(dom.modalTags);
+  if (Array.isArray(product.tags)) {
+    for (const tag of product.tags) {
+      if (typeof tag !== 'string' || !tag.trim()) continue;
+      const li = document.createElement('li');
+      li.className = 'tag-pill';
+      li.textContent = tag.trim();
+      dom.modalTags.appendChild(li);
+    }
+  }
+  const hasTags = dom.modalTags.childElementCount > 0;
+  dom.modalTags.hidden = !hasTags;
+  dom.modalMeta.hidden = !category && !hasTags;
+
   dom.modalDescription.textContent =
     product.description || 'Modelo fabricado a pedido en nuestro taller.';
   dom.modalDimensions.textContent = product.dimensions || 'Consultar medidas disponibles';
