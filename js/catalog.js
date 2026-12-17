@@ -54,7 +54,7 @@ export function buildWhatsAppUrl(phoneNumber, message) {
 export function buildProductWhatsAppMessage(productName) {
   const name = typeof productName === 'string' ? productName.trim() : '';
   if (!name) {
-    return 'Hola, me gustaría cotizar este modelo y consultar por disponibilidad y despacho.';
+    return 'Hola, me gustaría cotizar alguno de sus modelos disponibles y consultar por disponibilidad y despacho.';
   }
   return `Hola, me gustaría cotizar el modelo "${name}" y consultar por disponibilidad y despacho.`;
 }
