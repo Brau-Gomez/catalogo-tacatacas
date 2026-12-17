@@ -60,48 +60,50 @@
         </section>
 
         <section class="filters-section" aria-label="Buscar y filtrar modelos">
-          <div class="search-box">
-            <label for="search-input" class="sr-only">Buscar modelo de taca-taca</label>
-            <svg
-              class="search-icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <circle cx="11" cy="11" r="8" />
-              <path d="m21 21-4.3-4.3" />
-            </svg>
-            <input
-              id="search-input"
-              class="search-input"
-              type="search"
-              placeholder="Buscar por modelo, material o uso (ej. familiar, bar, fichero)..."
-              autocomplete="off"
-            />
-          </div>
+          <div class="search-bar">
+            <div class="search-field">
+              <label for="search-input" class="sr-only">Buscar modelo de taca-taca</label>
+              <svg
+                class="search-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input
+                id="search-input"
+                class="search-input"
+                type="search"
+                placeholder="Buscar por modelo, material o uso (ej. familiar, bar, fichero)..."
+                autocomplete="off"
+              />
+            </div>
 
-          <div id="category-filter-group" class="filter-group" hidden>
-            <span class="filter-label">Categorías</span>
-            <div
-              id="category-chips"
-              class="chips-row"
-              role="group"
-              aria-label="Filtrar por categoría"
-            ></div>
-          </div>
+            <div id="search-filters" class="search-filters" hidden>
+              <div id="category-filter-group" class="search-select-wrap" hidden>
+                <label for="category-select" class="sr-only">Filtrar por categoría</label>
+                <select
+                  id="category-select"
+                  class="search-select"
+                  aria-label="Filtrar por categoría"
+                ></select>
+              </div>
 
-          <div id="tag-filter-group" class="filter-group" hidden>
-            <span class="filter-label">Uso o estilo</span>
-            <div
-              id="tag-chips"
-              class="chips-row"
-              role="group"
-              aria-label="Filtrar por etiqueta"
-            ></div>
+              <div id="tag-filter-group" class="search-select-wrap" hidden>
+                <label for="tag-select" class="sr-only">Filtrar por uso o estilo</label>
+                <select
+                  id="tag-select"
+                  class="search-select"
+                  aria-label="Filtrar por uso o estilo"
+                ></select>
+              </div>
+            </div>
           </div>
         </section>
 

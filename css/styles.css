@@ -206,20 +206,34 @@ a {
   margin-bottom: 1rem;
 }
 
-.search-box {
+.search-bar {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: border-color var(--transition-fast);
+}
+
+.search-bar:focus-within {
+  border-color: var(--color-accent);
+}
+
+.search-field {
   position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .search-input {
   width: 100%;
   min-height: 2.75rem;
   padding: 0.625rem 0.875rem 0.625rem 2.5rem;
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-md);
+  background-color: transparent;
+  border: 0;
   font-size: 1rem;
-  box-shadow: var(--shadow-sm);
-  transition: border-color var(--transition-fast);
 }
 
 .search-input::placeholder {
@@ -227,7 +241,7 @@ a {
 }
 
 .search-input:focus {
-  border-color: var(--color-accent);
+  outline: none;
 }
 
 .search-icon {
@@ -241,56 +255,53 @@ a {
   pointer-events: none;
 }
 
-.filter-group {
+.search-filters {
   display: flex;
-  flex-direction: column;
-  gap: 0.375rem;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-surface-muted);
 }
 
-.filter-label {
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--color-text-muted);
+.search-select-wrap {
+  position: relative;
+  flex: 1 1 10rem;
+  min-width: 0;
 }
 
-.chips-row {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  overflow-x: auto;
-  padding-bottom: 0.25rem;
-  scrollbar-width: thin;
-  -webkit-overflow-scrolling: touch;
+.search-select-wrap + .search-select-wrap {
+  border-left: 1px solid var(--color-border);
 }
 
-.chip {
-  flex: 0 0 auto;
-  min-height: 2.125rem;
-  padding: 0.35rem 0.85rem;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--color-border-strong);
-  background-color: var(--color-surface);
+.search-select-wrap::after {
+  content: "";
+  position: absolute;
+  right: 0.85rem;
+  top: 50%;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 2px solid var(--color-text-secondary);
+  border-bottom: 2px solid var(--color-text-secondary);
+  transform: translateY(-65%) rotate(45deg);
+  pointer-events: none;
+}
+
+.search-select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 2.1rem 0.5rem 0.85rem;
+  border: 0;
+  background-color: transparent;
   color: var(--color-text-secondary);
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   cursor: pointer;
-  white-space: nowrap;
-  transition: background-color var(--transition-fast),
-    border-color var(--transition-fast), color var(--transition-fast);
+  appearance: none;
+  -webkit-appearance: none;
 }
 
-.chip:hover {
-  background-color: var(--color-surface-muted);
+.search-select:focus {
+  outline: none;
   color: var(--color-text);
-}
-
-.chip[aria-pressed="true"] {
-  background-color: var(--color-accent);
-  border-color: var(--color-accent);
-  color: var(--color-text-inverse);
-  font-weight: 600;
 }
 
 .results-toolbar {
@@ -383,7 +394,7 @@ a {
   flex-direction: column;
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-media);
   overflow: hidden;
   box-shadow: var(--shadow-sm);
   transition: box-shadow var(--transition-fast), transform var(--transition-fast);
@@ -578,7 +589,7 @@ a {
 
 .modal-main-image-wrap {
   aspect-ratio: 4 / 3;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-media);
   overflow: hidden;
   background-color: var(--color-surface-muted);
   border: 1px solid var(--color-border);
@@ -778,6 +789,22 @@ a {
     display: inline;
   }
 
+  .search-bar {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .search-filters {
+    flex: 0 0 auto;
+    border-top: 0;
+    border-left: 1px solid var(--color-border);
+  }
+
+  .search-select-wrap {
+    flex: 0 1 auto;
+    min-width: 11rem;
+  }
+
   .catalog-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
@@ -805,6 +832,22 @@ a {
 }
 
 @media (min-width: 1024px) {
+  .search-bar {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .search-filters {
+    flex: 0 0 auto;
+    border-top: 0;
+    border-left: 1px solid var(--color-border);
+  }
+
+  .search-select-wrap {
+    flex: 0 1 auto;
+    min-width: 11rem;
+  }
+
   .catalog-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }

@@ -29,10 +29,11 @@ const dom = {
   footerNote: document.getElementById('footer-note'),
   floatingWhatsapp: document.getElementById('floating-whatsapp'),
   searchInput: document.getElementById('search-input'),
+  searchFilters: document.getElementById('search-filters'),
   categoryFilterGroup: document.getElementById('category-filter-group'),
-  categoryChips: document.getElementById('category-chips'),
+  categorySelect: document.getElementById('category-select'),
   tagFilterGroup: document.getElementById('tag-filter-group'),
-  tagChips: document.getElementById('tag-chips'),
+  tagSelect: document.getElementById('tag-select'),
   resultsCount: document.getElementById('results-count'),
   toolbarClearBtn: document.getElementById('toolbar-clear-btn'),
   statusBanner: document.getElementById('status-banner'),
@@ -132,19 +133,22 @@ function hasActiveFilters() {
   );
 }
 
-function renderChipList(container, items, selectedValue, onSelect) {
-  clearElement(container);
+function renderSelectOptions(selectEl, items, selectedValue, allLabel) {
+  clearElement(selectEl);
 
-  const options = [ALL_FILTER, ...items];
-  for (const option of options) {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'chip';
-    button.textContent = option;
-    button.setAttribute('aria-pressed', String(option === selectedValue));
-    button.addEventListener('click', () => onSelect(option));
-    container.appendChild(button);
+  const allOption = document.createElement('option');
+  allOption.value = ALL_FILTER;
+  allOption.textContent = allLabel;
+  selectEl.appendChild(allOption);
+
+  for (const item of items) {
+    const option = document.createElement('option');
+    option.value = item;
+    option.textContent = item;
+    selectEl.appendChild(option);
   }
+
+  selectEl.value = selectedValue;
 }
 
 function renderFilters() {
@@ -153,14 +157,15 @@ function renderFilters() {
 
   if (showCategories) {
     const categories = getCategories(state.availableProducts);
-    renderChipList(dom.categoryChips, categories, state.category, (category) => {
-      state.category = category;
-      renderFilters();
-      renderCatalog();
-    });
+    renderSelectOptions(
+      dom.categorySelect,
+      categories,
+      state.category,
+      'Todas las categorías'
+    );
   } else {
     state.category = ALL_FILTER;
-    clearElement(dom.categoryChips);
+    clearElement(dom.categorySelect);
   }
 
   const tags = getTags(state.availableProducts, state.category);
@@ -173,16 +178,14 @@ function renderFilters() {
     state.tag = ALL_FILTER;
   }
 
-  dom.tagFilterGroup.hidden = tags.length === 0;
+  const showTags = tags.length > 0;
+  dom.tagFilterGroup.hidden = !showTags;
+  dom.searchFilters.hidden = !showCategories && !showTags;
 
-  if (tags.length > 0) {
-    renderChipList(dom.tagChips, tags, state.tag, (tag) => {
-      state.tag = tag;
-      renderFilters();
-      renderCatalog();
-    });
+  if (showTags) {
+    renderSelectOptions(dom.tagSelect, tags, state.tag, 'Todos los usos');
   } else {
-    clearElement(dom.tagChips);
+    clearElement(dom.tagSelect);
   }
 }
 
@@ -532,6 +535,17 @@ async function loadCatalog() {
 function bindEvents() {
   dom.searchInput.addEventListener('input', (event) => {
     state.query = event.target.value;
+    renderCatalog();
+  });
+
+  dom.categorySelect.addEventListener('change', (event) => {
+    state.category = event.target.value || ALL_FILTER;
+    renderFilters();
+    renderCatalog();
+  });
+
+  dom.tagSelect.addEventListener('change', (event) => {
+    state.tag = event.target.value || ALL_FILTER;
     renderCatalog();
   });
 
