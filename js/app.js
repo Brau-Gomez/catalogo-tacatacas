@@ -307,21 +307,21 @@ function createProductCard(product) {
   const header = document.createElement('div');
   header.className = 'card-header';
 
+  const title = document.createElement('h2');
+  title.className = 'card-title';
+
   const titleBtn = document.createElement('button');
   titleBtn.type = 'button';
   titleBtn.className = 'card-title-btn';
+  titleBtn.textContent = name;
   titleBtn.addEventListener('click', () => openProductModal(product));
-
-  const title = document.createElement('h2');
-  title.className = 'card-title';
-  title.textContent = name;
-  titleBtn.appendChild(title);
+  title.appendChild(titleBtn);
 
   const price = document.createElement('p');
   price.className = 'card-price';
   price.textContent = formatPrice(product.price);
 
-  header.append(titleBtn, price);
+  header.append(title, price);
   body.appendChild(header);
 
   if (Array.isArray(product.shortSpecs) && product.shortSpecs.length > 0) {
