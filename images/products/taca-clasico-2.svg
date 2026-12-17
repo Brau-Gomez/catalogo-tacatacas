@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Clásico Familiar vista detalle - Foto de referencia">
+  <defs>
+    <linearGradient id="bg-clasico-2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5efe6" />
+      <stop offset="100%" stop-color="#e5dac7" />
+    </linearGradient>
+    <linearGradient id="wood-clasico-2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b46b2c" />
+      <stop offset="100%" stop-color="#7c4316" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-clasico-2)" />
+
+  <!-- Vista lateral / detalle de mueble y patas -->
+  <rect x="130" y="160" width="540" height="120" rx="14" fill="url(#wood-clasico-2)" />
+  <rect x="155" y="180" width="490" height="24" rx="6" fill="#1e6b3f" opacity="0.9" />
+  <rect x="165" y="280" width="38" height="150" rx="6" fill="#7c4316" />
+  <rect x="597" y="280" width="38" height="150" rx="6" fill="#7c4316" />
+  <rect x="195" y="345" width="410" height="18" rx="4" fill="#9a5822" />
+
+  <!-- Puños y barras en vista lateral -->
+  <g>
+    <rect x="235" y="138" width="16" height="44" rx="8" fill="#1f2937" />
+    <circle cx="243" cy="136" r="10" fill="#d1d5db" />
+    <rect x="335" y="138" width="16" height="44" rx="8" fill="#1f2937" />
+    <circle cx="343" cy="136" r="10" fill="#dc2626" />
+    <rect x="445" y="138" width="16" height="44" rx="8" fill="#1f2937" />
+    <circle cx="453" cy="136" r="10" fill="#1d4ed8" />
+    <rect x="545" y="138" width="16" height="44" rx="8" fill="#1f2937" />
+    <circle cx="553" cy="136" r="10" fill="#d1d5db" />
+  </g>
+
+  <!-- Etiqueta Foto de referencia -->
+  <rect x="572" y="34" width="184" height="34" rx="17" fill="#ffffff" opacity="0.9" />
+  <text x="664" y="56" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#6b5e4e">Foto de referencia</text>
+
+  <!-- Título -->
+  <text x="400" y="510" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#2c241b">Taca-Taca Clásico Familiar</text>
+  <text x="400" y="544" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#6b5e4e">Vista lateral • Estructura y patas en madera</text>
+</svg>

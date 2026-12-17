@@ -1,0 +1,124 @@
+[
+  {
+    "id": "taca-clasico",
+    "name": "Taca-Taca Clásico Familiar",
+    "category": "Taca-Tacas",
+    "tags": ["Hogar"],
+    "price": 289990,
+    "shortSpecs": [
+      "Mueble en madera terciada barnizada",
+      "Barras de acero cromado 14 mm",
+      "Incluye 4 pelotas de juego"
+    ],
+    "description": "Modelo tradicional pensado para quinchos, terrazas techadas y salas de estar. Ofrece una jugada suave, estructura firme y terminación barnizada resistente al uso familiar diario.",
+    "dimensions": "140 × 75 × 88 cm (Largo × Ancho × Alto)",
+    "materials": "Mueble en terciado estructural 18 mm, patas en pino cepillado, barras de acero cromado y jugadores de aluminio pintado.",
+    "images": [
+      "images/products/taca-clasico.svg",
+      "images/products/taca-clasico-2.svg"
+    ],
+    "badge": "Más pedido",
+    "available": true
+  },
+  {
+    "id": "taca-comercial",
+    "name": "Taca-Taca Comercial Reforzado",
+    "category": "Taca-Tacas",
+    "tags": ["Comercial / Bar"],
+    "price": 395000,
+    "shortSpecs": [
+      "Estructura reforzada para alto tráfico",
+      "Topes de goma y rodamientos sellados",
+      "Patas con niveladores metálicos"
+    ],
+    "description": "Diseñado para bares, pubs, centros de eventos y salas recreativas. Soporta partidas intensas gracias a sus esquinas reforzadas, barras de mayor espesor y patas nivelables.",
+    "dimensions": "145 × 78 × 90 cm (Largo × Ancho × Alto)",
+    "materials": "Terciado marino 20 mm con cantos en aluminio, barras de acero macizo 16 mm, puños antideslizantes y niveladores de acero.",
+    "images": [
+      "images/products/taca-comercial.svg",
+      "images/products/taca-comercial-2.svg"
+    ],
+    "badge": "Uso rudo",
+    "available": true
+  },
+  {
+    "id": "taca-fichero",
+    "name": "Taca-Taca Con Fichero",
+    "category": "Taca-Tacas",
+    "tags": ["Comercial / Bar", "Personalizable"],
+    "price": "Desde $480.000",
+    "shortSpecs": [
+      "Sistema fichero mecánico para monedas o fichas",
+      "Bandeja interna segura con chapa",
+      "Cancha iluminada opcional"
+    ],
+    "description": "Mesa profesional con mecanismo fichero mecánico de alta durabilidad, ideal para locales comerciales, hostales o emprendimientos de arriendo. Incluye gaveta con llave y mantención sencilla.",
+    "dimensions": "148 × 80 × 91 cm (Largo × Ancho × Alto)",
+    "materials": "Mueble laminado de alta resistencia, fichero metálico mecánico, barras telescópicas o pasantes y cancha en melamina verde.",
+    "images": [
+      "images/products/taca-fichero.svg"
+    ],
+    "badge": null,
+    "available": true
+  },
+  {
+    "id": "taca-corporativo",
+    "name": "Taca-Taca Corporativo Personalizado",
+    "category": "Taca-Tacas",
+    "tags": ["Personalizable", "Comercial / Bar"],
+    "price": null,
+    "shortSpecs": [
+      "Ploteo con logo de empresa o equipo",
+      "Colores de cancha y jugadores a elección",
+      "Ideal para oficinas y activaciones"
+    ],
+    "description": "Fabricado a medida con la identidad visual de tu empresa, club deportivo o marca. Personalizamos laterales, cancha, camisetas de los jugadores y colores de estructura.",
+    "dimensions": "142 × 76 × 89 cm (Largo × Ancho × Alto)",
+    "materials": "Mueble en MDF/terciado con gráfica laminada UV, barras de acero cromado, jugadores pintados a mano según paleta solicitada.",
+    "images": [
+      "images/products/taca-corporativo.svg"
+    ],
+    "badge": "A pedido",
+    "available": true
+  },
+  {
+    "id": "taca-compacto",
+    "name": "Taca-Taca Compacto Infantil",
+    "category": "Taca-Tacas",
+    "tags": ["Infantil / Compacto", "Hogar"],
+    "price": "Desde $249.990",
+    "shortSpecs": [
+      "Altura cómoda para niñas, niños y jóvenes",
+      "Esquinas redondeadas y puños suaves",
+      "Fácil de mover en departamentos"
+    ],
+    "description": "Versión más liviana y compacta pensada para dormitorios, departamentos y espacios reducidos, sin perder la firmeza de un taca-taca de taller. Disponible con patas desmontables.",
+    "dimensions": "120 × 65 × 78 cm (Largo × Ancho × Alto)",
+    "materials": "Terciado 15 mm con bordes redondeados, barras cromadas con puntas cubiertas y jugadores livianos de alto impacto.",
+    "images": [
+      "images/products/taca-compacto.svg"
+    ],
+    "badge": null,
+    "available": true
+  },
+  {
+    "id": "taca-premium",
+    "name": "Taca-Taca Madera Nativa Premium",
+    "category": "Taca-Tacas",
+    "tags": ["Hogar", "Personalizable"],
+    "price": null,
+    "shortSpecs": [
+      "Terminación en madera natural vitrificada",
+      "Marcadores metálicos y detalles artesanales",
+      "Fabricación por encargo"
+    ],
+    "description": "Pieza de mueblería fina pensada para integrarse en livings, quinchos de diseño o salas de juego de alto estándar. Combina estética cálida en madera seleccionada con mecánica precisa.",
+    "dimensions": "146 × 78 × 89 cm (Largo × Ancho × Alto)",
+    "materials": "Enchapado en madera nativa seleccionada (rauli o lenga según disponibilidad), herrajes en bronce o acero negro y cancha antirreflejo.",
+    "images": [
+      "images/products/taca-premium.svg"
+    ],
+    "badge": "Edición taller",
+    "available": true
+  }
+]

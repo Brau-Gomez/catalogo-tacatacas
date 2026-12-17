@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Compacto Infantil - Foto de referencia">
+  <defs>
+    <linearGradient id="bg-compacto" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf6ec" />
+      <stop offset="100%" stop-color="#f5e6d0" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-compacto)" />
+
+  <!-- Marco compacto (esquinas más redondeadas) -->
+  <rect x="145" y="115" width="510" height="300" rx="28" fill="#c27834" />
+  <rect x="167" y="137" width="466" height="256" rx="14" fill="#237a47" />
+
+  <!-- Líneas de cancha -->
+  <rect x="180" y="150" width="440" height="230" rx="6" fill="none" stroke="#ecfdf5" stroke-width="3" opacity="0.85" />
+  <line x1="400" y1="150" x2="400" y2="380" stroke="#ecfdf5" stroke-width="3" opacity="0.85" />
+  <circle cx="400" cy="265" r="40" fill="none" stroke="#ecfdf5" stroke-width="3" opacity="0.85" />
+  <rect x="180" y="210" width="48" height="110" fill="none" stroke="#ecfdf5" stroke-width="3" opacity="0.85" />
+  <rect x="572" y="210" width="48" height="110" fill="none" stroke="#ecfdf5" stroke-width="3" opacity="0.85" />
+
+  <!-- 4 barras compactas -->
+  <g stroke="#e5e7eb" stroke-width="5" stroke-linecap="round">
+    <line x1="225" y1="98" x2="225" y2="432" />
+    <line x1="320" y1="98" x2="320" y2="432" />
+    <line x1="480" y1="98" x2="480" y2="432" />
+    <line x1="575" y1="98" x2="575" y2="432" />
+  </g>
+  <g fill="#ef4444">
+    <circle cx="225" cy="265" r="10" />
+    <circle cx="320" cy="215" r="10" />
+    <circle cx="320" cy="315" r="10" />
+  </g>
+  <g fill="#2563eb">
+    <circle cx="575" cy="265" r="10" />
+    <circle cx="480" cy="215" r="10" />
+    <circle cx="480" cy="315" r="10" />
+  </g>
+  <circle cx="400" cy="265" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2" />
+
+  <!-- Etiqueta Foto de referencia -->
+  <rect x="572" y="34" width="184" height="34" rx="17" fill="#ffffff" opacity="0.92" />
+  <text x="664" y="56" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#785e43">Foto de referencia</text>
+
+  <text x="400" y="510" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#2c2116">Taca-Taca Compacto Infantil</text>
+  <text x="400" y="544" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#785e43">Formato liviano • Ideal para espacios reducidos</text>
+</svg>

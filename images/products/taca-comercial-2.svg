@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Comercial Reforzado detalle patas - Foto de referencia">
+  <defs>
+    <linearGradient id="bg-comercial-2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef2f5" />
+      <stop offset="100%" stop-color="#d9e2e8" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-comercial-2)" />
+
+  <!-- Vista detalle barras, topes y niveladores -->
+  <rect x="130" y="155" width="540" height="125" rx="10" fill="#1f2937" stroke="#9ca3af" stroke-width="4" />
+  <rect x="160" y="280" width="44" height="145" rx="4" fill="#374151" />
+  <rect x="596" y="280" width="44" height="145" rx="4" fill="#374151" />
+  <!-- Niveladores -->
+  <rect x="154" y="422" width="56" height="14" rx="4" fill="#9ca3af" />
+  <rect x="590" y="422" width="56" height="14" rx="4" fill="#9ca3af" />
+  <rect x="204" y="348" width="392" height="22" rx="4" fill="#4b5563" />
+
+  <!-- Indicadores de barras reforzadas -->
+  <g>
+    <rect x="220" y="195" width="360" height="12" rx="6" fill="#d1d5db" />
+    <rect x="205" y="190" width="34" height="22" rx="4" fill="#111827" />
+    <rect x="561" y="190" width="34" height="22" rx="4" fill="#111827" />
+    <circle cx="320" cy="201" r="14" fill="#f59e0b" />
+    <circle cx="480" cy="201" r="14" fill="#0ea5e9" />
+  </g>
+
+  <!-- Etiqueta Foto de referencia -->
+  <rect x="572" y="34" width="184" height="34" rx="17" fill="#ffffff" opacity="0.92" />
+  <text x="664" y="56" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#4b5563">Foto de referencia</text>
+
+  <text x="400" y="510" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#111827">Taca-Taca Comercial Reforzado</text>
+  <text x="400" y="544" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#4b5563">Detalle lateral • Niveladores y topes reforzados</text>
+</svg>

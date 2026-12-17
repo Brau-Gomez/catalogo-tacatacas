@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Corporativo Personalizado - Foto de referencia">
+  <defs>
+    <linearGradient id="bg-corp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff4fb" />
+      <stop offset="100%" stop-color="#dce7f5" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-corp)" />
+
+  <!-- Marco corporativo -->
+  <rect x="110" y="95" width="580" height="340" rx="18" fill="#1e3a8a" />
+  <rect x="134" y="119" width="532" height="292" rx="8" fill="#1e40af" />
+
+  <!-- Líneas de cancha -->
+  <rect x="148" y="133" width="504" height="264" fill="none" stroke="#dbeafe" stroke-width="3" opacity="0.85" />
+  <line x1="400" y1="133" x2="400" y2="397" stroke="#dbeafe" stroke-width="3" opacity="0.85" />
+  <circle cx="400" cy="265" r="50" fill="#1d4ed8" stroke="#dbeafe" stroke-width="3" />
+  <text x="400" y="271" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">TU LOGO</text>
+  <rect x="148" y="200" width="56" height="130" fill="none" stroke="#dbeafe" stroke-width="3" opacity="0.85" />
+  <rect x="596" y="200" width="56" height="130" fill="none" stroke="#dbeafe" stroke-width="3" opacity="0.85" />
+
+  <!-- Barras -->
+  <g stroke="#e2e8f0" stroke-width="5" stroke-linecap="round">
+    <line x1="190" y1="78" x2="190" y2="452" />
+    <line x1="260" y1="78" x2="260" y2="452" />
+    <line x1="330" y1="78" x2="330" y2="452" />
+    <line x1="470" y1="78" x2="470" y2="452" />
+    <line x1="540" y1="78" x2="540" y2="452" />
+    <line x1="610" y1="78" x2="610" y2="452" />
+  </g>
+  <g fill="#ffffff">
+    <circle cx="190" cy="265" r="10" />
+    <circle cx="260" cy="205" r="10" />
+    <circle cx="260" cy="325" r="10" />
+    <circle cx="470" cy="185" r="10" />
+    <circle cx="470" cy="345" r="10" />
+  </g>
+  <g fill="#f97316">
+    <circle cx="610" cy="265" r="10" />
+    <circle cx="540" cy="205" r="10" />
+    <circle cx="540" cy="325" r="10" />
+    <circle cx="330" cy="185" r="10" />
+    <circle cx="330" cy="345" r="10" />
+  </g>
+
+  <!-- Etiqueta Foto de referencia -->
+  <rect x="572" y="34" width="184" height="34" rx="17" fill="#ffffff" opacity="0.92" />
+  <text x="664" y="56" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#475569">Foto de referencia</text>
+
+  <text x="400" y="510" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#0f172a">Taca-Taca Corporativo Personalizado</text>
+  <text x="400" y="544" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#475569">Ploteo con logo y colores a elección</text>
+</svg>
