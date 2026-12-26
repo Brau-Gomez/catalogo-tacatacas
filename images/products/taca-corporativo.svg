@@ -1,52 +1,153 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Corporativo Personalizado - Foto de referencia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Corporativo Personalizado, vista superior">
   <defs>
-    <linearGradient id="bg-corp" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#eff4fb" />
-      <stop offset="100%" stop-color="#dce7f5" />
+    <radialGradient id="studio-bg-corp" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#f5f7f8" />
+      <stop offset="100%" stop-color="#dfe5ea" />
+    </radialGradient>
+    <linearGradient id="navy-cabinet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a6e" />
+      <stop offset="55%" stop-color="#152a52" />
+      <stop offset="100%" stop-color="#0e1d3b" />
     </linearGradient>
+    <linearGradient id="corp-pitch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4487" />
+      <stop offset="100%" stop-color="#153266" />
+    </linearGradient>
+    <linearGradient id="rod-corp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8" />
+      <stop offset="45%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#64748b" />
+    </linearGradient>
+    <filter id="shadow-corp" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.2" />
+    </filter>
+    <clipPath id="pitch-clip-corp">
+      <rect x="138" y="138" width="524" height="324" rx="6" />
+    </clipPath>
   </defs>
-  <rect width="800" height="600" fill="url(#bg-corp)" />
 
-  <!-- Marco corporativo -->
-  <rect x="110" y="95" width="580" height="340" rx="18" fill="#1e3a8a" />
-  <rect x="134" y="119" width="532" height="292" rx="8" fill="#1e40af" />
+  <rect width="800" height="600" fill="url(#studio-bg-corp)" />
 
-  <!-- Líneas de cancha -->
-  <rect x="148" y="133" width="504" height="264" fill="none" stroke="#dbeafe" stroke-width="3" opacity="0.85" />
-  <line x1="400" y1="133" x2="400" y2="397" stroke="#dbeafe" stroke-width="3" opacity="0.85" />
-  <circle cx="400" cy="265" r="50" fill="#1d4ed8" stroke="#dbeafe" stroke-width="3" />
-  <text x="400" y="271" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">TU LOGO</text>
-  <rect x="148" y="200" width="56" height="130" fill="none" stroke="#dbeafe" stroke-width="3" opacity="0.85" />
-  <rect x="596" y="200" width="56" height="130" fill="none" stroke="#dbeafe" stroke-width="3" opacity="0.85" />
-
-  <!-- Barras -->
-  <g stroke="#e2e8f0" stroke-width="5" stroke-linecap="round">
-    <line x1="190" y1="78" x2="190" y2="452" />
-    <line x1="260" y1="78" x2="260" y2="452" />
-    <line x1="330" y1="78" x2="330" y2="452" />
-    <line x1="470" y1="78" x2="470" y2="452" />
-    <line x1="540" y1="78" x2="540" y2="452" />
-    <line x1="610" y1="78" x2="610" y2="452" />
-  </g>
-  <g fill="#ffffff">
-    <circle cx="190" cy="265" r="10" />
-    <circle cx="260" cy="205" r="10" />
-    <circle cx="260" cy="325" r="10" />
-    <circle cx="470" cy="185" r="10" />
-    <circle cx="470" cy="345" r="10" />
-  </g>
-  <g fill="#f97316">
-    <circle cx="610" cy="265" r="10" />
-    <circle cx="540" cy="205" r="10" />
-    <circle cx="540" cy="325" r="10" />
-    <circle cx="330" cy="185" r="10" />
-    <circle cx="330" cy="345" r="10" />
+  <g filter="url(#shadow-corp)">
+    <rect x="106" y="106" width="588" height="388" rx="18" fill="url(#navy-cabinet)" />
   </g>
 
-  <!-- Etiqueta Foto de referencia -->
-  <rect x="572" y="34" width="184" height="34" rx="17" fill="#ffffff" opacity="0.92" />
-  <text x="664" y="56" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#475569">Foto de referencia</text>
+  <!-- Mueble ploteado corporativo con franja de acento -->
+  <rect x="106" y="106" width="588" height="388" rx="18" fill="url(#navy-cabinet)" stroke="#3b5e9c" stroke-width="2.5" />
+  <line x1="126" y1="120" x2="674" y2="120" stroke="#f97316" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+  <line x1="126" y1="480" x2="674" y2="480" stroke="#f97316" stroke-width="3" stroke-linecap="round" opacity="0.9" />
 
-  <text x="400" y="510" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#0f172a">Taca-Taca Corporativo Personalizado</text>
-  <text x="400" y="544" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#475569">Ploteo con logo y colores a elección</text>
+  <!-- Arcos -->
+  <rect x="114" y="236" width="24" height="128" rx="4" fill="#091326" />
+  <rect x="662" y="236" width="24" height="128" rx="4" fill="#091326" />
+
+  <!-- Cancha corporativa personalizada -->
+  <g clip-path="url(#pitch-clip-corp)">
+    <rect x="138" y="138" width="524" height="324" fill="url(#corp-pitch)" />
+    <!-- Franjas geométricas sutiles -->
+    <g fill="#224e99" opacity="0.5">
+      <polygon points="138,138 228,138 168,462 138,462" />
+      <polygon points="318,138 408,138 348,462 258,462" />
+      <polygon points="498,138 588,138 528,462 438,462" />
+    </g>
+    <g fill="none" stroke="#dbeafe" stroke-width="2.5" opacity="0.88">
+      <rect x="154" y="154" width="492" height="292" />
+      <line x1="400" y1="154" x2="400" y2="446" />
+      <circle cx="400" cy="300" r="52" fill="#173873" />
+      <rect x="154" y="218" width="66" height="164" />
+      <rect x="154" y="252" width="26" height="96" />
+      <rect x="580" y="218" width="66" height="164" />
+      <rect x="620" y="252" width="26" height="96" />
+    </g>
+    <!-- Emblema geométrico central personalizable -->
+    <g transform="translate(400, 300)">
+      <path d="M0 -28 L24 -16 V4 C24 19 13 28 0 33 C-13 28 -24 19 -24 4 V-16 Z" fill="#0f244a" stroke="#f97316" stroke-width="2.5" />
+      <path d="M0 -18 L14 -10 V3 C14 12 7 18 0 21 C-7 18 -14 12 -14 3 V-10 Z" fill="none" stroke="#dbeafe" stroke-width="1.8" />
+      <circle cx="0" cy="1" r="5" fill="#f97316" />
+    </g>
+  </g>
+
+  <!-- Barras con mangos blancos personalizados -->
+  <g>
+    <rect x="186" y="54" width="7" height="456" rx="3.5" fill="url(#rod-corp)" />
+    <rect x="182" y="42" width="15" height="54" rx="5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+    <rect x="256" y="54" width="7" height="456" rx="3.5" fill="url(#rod-corp)" />
+    <rect x="252" y="42" width="15" height="54" rx="5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+    <rect x="330" y="90" width="7" height="456" rx="3.5" fill="url(#rod-corp)" />
+    <rect x="326" y="504" width="15" height="54" rx="5" fill="#f97316" stroke="#c2410c" stroke-width="1.2" />
+    <rect x="463" y="54" width="7" height="456" rx="3.5" fill="url(#rod-corp)" />
+    <rect x="459" y="42" width="15" height="54" rx="5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+    <rect x="537" y="90" width="7" height="456" rx="3.5" fill="url(#rod-corp)" />
+    <rect x="533" y="504" width="15" height="54" rx="5" fill="#f97316" stroke="#c2410c" stroke-width="1.2" />
+    <rect x="607" y="90" width="7" height="456" rx="3.5" fill="url(#rod-corp)" />
+    <rect x="603" y="504" width="15" height="54" rx="5" fill="#f97316" stroke="#c2410c" stroke-width="1.2" />
+  </g>
+
+  <!-- Jugadores Blancos -->
+  <g>
+    <g transform="translate(189.5, 300)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#1e3a6e" />
+    </g>
+    <g transform="translate(259.5, 224)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#1e3a6e" />
+    </g>
+    <g transform="translate(259.5, 376)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#1e3a6e" />
+    </g>
+    <g transform="translate(466.5, 206)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#1e3a6e" />
+    </g>
+    <g transform="translate(466.5, 300)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#1e3a6e" />
+    </g>
+    <g transform="translate(466.5, 394)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#1e3a6e" />
+    </g>
+  </g>
+
+  <!-- Jugadores Naranja Corporativo -->
+  <g>
+    <g transform="translate(610.5, 300)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f97316" stroke="#9a3412" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#f8fafc" />
+    </g>
+    <g transform="translate(540.5, 224)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f97316" stroke="#9a3412" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#f8fafc" />
+    </g>
+    <g transform="translate(540.5, 376)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f97316" stroke="#9a3412" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#f8fafc" />
+    </g>
+    <g transform="translate(333.5, 206)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f97316" stroke="#9a3412" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#f8fafc" />
+    </g>
+    <g transform="translate(333.5, 300)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f97316" stroke="#9a3412" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#f8fafc" />
+    </g>
+    <g transform="translate(333.5, 394)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#09152b" opacity="0.35" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#f97316" stroke="#9a3412" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#f8fafc" />
+    </g>
+  </g>
 </svg>

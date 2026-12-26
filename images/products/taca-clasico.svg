@@ -1,60 +1,209 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Clásico Familiar - Foto de referencia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Clásico Familiar, vista superior">
   <defs>
-    <linearGradient id="bg-clasico" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f7f3eb" />
-      <stop offset="100%" stop-color="#ebe2d3" />
+    <radialGradient id="studio-bg" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#f6f7f5" />
+      <stop offset="100%" stop-color="#e3e7e1" />
+    </radialGradient>
+    <linearGradient id="wood-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c48244" />
+      <stop offset="50%" stop-color="#a8672e" />
+      <stop offset="100%" stop-color="#874e1e" />
     </linearGradient>
-    <linearGradient id="wood-clasico" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#b46b2c" />
-      <stop offset="100%" stop-color="#874c1b" />
+    <linearGradient id="wood-bevel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d89b5d" />
+      <stop offset="100%" stop-color="#6e3d14" />
     </linearGradient>
+    <linearGradient id="chrome-rod" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9ca6a0" />
+      <stop offset="40%" stop-color="#f3f6f4" />
+      <stop offset="65%" stop-color="#c5cdc8" />
+      <stop offset="100%" stop-color="#7c8781" />
+    </linearGradient>
+    <linearGradient id="grip-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#171d19" />
+      <stop offset="45%" stop-color="#353f39" />
+      <stop offset="100%" stop-color="#111613" />
+    </linearGradient>
+    <filter id="table-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#141c17" flood-opacity="0.18" />
+    </filter>
+    <clipPath id="pitch-clip">
+      <rect x="138" y="138" width="524" height="324" rx="6" />
+    </clipPath>
   </defs>
-  <rect width="800" height="600" fill="url(#bg-clasico)" />
 
-  <!-- Marco madera del taca-taca -->
-  <rect x="110" y="95" width="580" height="340" rx="18" fill="url(#wood-clasico)" />
-  <rect x="134" y="119" width="532" height="292" rx="8" fill="#1e6b3f" />
+  <rect width="800" height="600" fill="url(#studio-bg)" />
 
-  <!-- Líneas de cancha -->
-  <rect x="148" y="133" width="504" height="264" fill="none" stroke="#e9f5ed" stroke-width="3" opacity="0.85" />
-  <line x1="400" y1="133" x2="400" y2="397" stroke="#e9f5ed" stroke-width="3" opacity="0.85" />
-  <circle cx="400" cy="265" r="46" fill="none" stroke="#e9f5ed" stroke-width="3" opacity="0.85" />
-  <circle cx="400" cy="265" r="5" fill="#e9f5ed" opacity="0.9" />
-  <rect x="148" y="200" width="56" height="130" fill="none" stroke="#e9f5ed" stroke-width="3" opacity="0.85" />
-  <rect x="596" y="200" width="56" height="130" fill="none" stroke="#e9f5ed" stroke-width="3" opacity="0.85" />
-
-  <!-- Barras y jugadores minimalistas -->
-  <g stroke="#d1d5db" stroke-width="5" stroke-linecap="round">
-    <line x1="190" y1="78" x2="190" y2="452" />
-    <line x1="260" y1="78" x2="260" y2="452" />
-    <line x1="330" y1="78" x2="330" y2="452" />
-    <line x1="470" y1="78" x2="470" y2="452" />
-    <line x1="540" y1="78" x2="540" y2="452" />
-    <line x1="610" y1="78" x2="610" y2="452" />
+  <!-- Sombra proyectada en el estudio -->
+  <g filter="url(#table-shadow)">
+    <rect x="106" y="106" width="588" height="388" rx="18" fill="url(#wood-top)" />
   </g>
-  <g fill="#dc2626">
-    <circle cx="190" cy="265" r="10" />
-    <circle cx="260" cy="205" r="10" />
-    <circle cx="260" cy="325" r="10" />
-    <circle cx="470" cy="185" r="10" />
-    <circle cx="470" cy="265" r="10" />
-    <circle cx="470" cy="345" r="10" />
-  </g>
-  <g fill="#1d4ed8">
-    <circle cx="610" cy="265" r="10" />
-    <circle cx="540" cy="205" r="10" />
-    <circle cx="540" cy="325" r="10" />
-    <circle cx="330" cy="185" r="10" />
-    <circle cx="330" cy="265" r="10" />
-    <circle cx="330" cy="345" r="10" />
-  </g>
-  <circle cx="400" cy="265" r="10" fill="#ffffff" stroke="#1f2937" stroke-width="2" />
 
-  <!-- Etiqueta Foto de referencia -->
-  <rect x="572" y="34" width="184" height="34" rx="17" fill="#ffffff" opacity="0.9" />
-  <text x="664" y="56" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#6b5e4e">Foto de referencia</text>
+  <!-- Marco madera barnizada con vetas sutiles -->
+  <rect x="106" y="106" width="588" height="388" rx="18" fill="url(#wood-top)" stroke="url(#wood-bevel)" stroke-width="3" />
+  <g stroke="#784217" stroke-width="1.2" opacity="0.22" fill="none">
+    <path d="M120 118 Q400 112 680 118" />
+    <path d="M120 128 Q400 133 680 127" />
+    <path d="M120 474 Q400 468 680 475" />
+    <path d="M120 484 Q400 489 680 483" />
+  </g>
 
-  <!-- Título del modelo -->
-  <text x="400" y="510" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#2c241b">Taca-Taca Clásico Familiar</text>
-  <text x="400" y="544" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#6b5e4e">Vista superior • Uso hogar y quincho</text>
+  <!-- Huecos de arco empotrados -->
+  <rect x="114" y="236" width="24" height="128" rx="4" fill="#2c190a" />
+  <rect x="662" y="236" width="24" height="128" rx="4" fill="#2c190a" />
+
+  <!-- Contadores de goles en madera -->
+  <g transform="translate(115, 168)">
+    <line x1="6" y1="0" x2="6" y2="54" stroke="#d9e0dc" stroke-width="2" />
+    <rect x="1" y="4" width="10" height="7" rx="2" fill="#c9362b" />
+    <rect x="1" y="14" width="10" height="7" rx="2" fill="#c9362b" />
+    <rect x="1" y="24" width="10" height="7" rx="2" fill="#c9362b" />
+    <rect x="1" y="42" width="10" height="7" rx="2" fill="#e5d7c4" />
+  </g>
+  <g transform="translate(673, 378)">
+    <line x1="6" y1="0" x2="6" y2="54" stroke="#d9e0dc" stroke-width="2" />
+    <rect x="1" y="4" width="10" height="7" rx="2" fill="#1d4d8f" />
+    <rect x="1" y="14" width="10" height="7" rx="2" fill="#1d4d8f" />
+    <rect x="1" y="34" width="10" height="7" rx="2" fill="#e5d7c4" />
+    <rect x="1" y="44" width="10" height="7" rx="2" fill="#e5d7c4" />
+  </g>
+
+  <!-- Cancha con franjas de césped -->
+  <g clip-path="url(#pitch-clip)">
+    <rect x="138" y="138" width="524" height="324" fill="#1a6338" />
+    <g fill="#1d6d3e">
+      <rect x="138" y="138" width="52.4" height="324" />
+      <rect x="242.8" y="138" width="52.4" height="324" />
+      <rect x="347.6" y="138" width="52.4" height="324" />
+      <rect x="452.4" y="138" width="52.4" height="324" />
+      <rect x="557.2" y="138" width="52.4" height="324" />
+    </g>
+    <!-- Sombra interior del borde de cancha -->
+    <rect x="138" y="138" width="524" height="324" rx="6" fill="none" stroke="#0d2e1b" stroke-width="8" opacity="0.28" />
+    <!-- Demarcación reglamentaria -->
+    <g fill="none" stroke="#ebf5ee" stroke-width="2.5" opacity="0.9">
+      <rect x="154" y="154" width="492" height="292" />
+      <line x1="400" y1="154" x2="400" y2="446" />
+      <circle cx="400" cy="300" r="46" />
+      <rect x="154" y="218" width="66" height="164" />
+      <rect x="154" y="252" width="26" height="96" />
+      <path d="M220 264 A38 38 0 0 1 220 336" />
+      <rect x="580" y="218" width="66" height="164" />
+      <rect x="620" y="252" width="26" height="96" />
+      <path d="M580 264 A38 38 0 0 0 580 336" />
+    </g>
+    <circle cx="400" cy="300" r="4" fill="#ebf5ee" />
+  </g>
+
+  <!-- Barras cromadas 14mm y mangos ergonómicos alternados -->
+  <g>
+    <!-- Barra 1 (Rojo - Arquero) -->
+    <rect x="186" y="54" width="7" height="456" rx="3.5" fill="url(#chrome-rod)" />
+    <rect x="182" y="42" width="15" height="54" rx="5" fill="url(#grip-dark)" />
+    <rect x="184" y="128" width="11" height="10" rx="2" fill="#1f2521" />
+    <rect x="184" y="462" width="11" height="10" rx="2" fill="#1f2521" />
+
+    <!-- Barra 2 (Rojo - Defensa) -->
+    <rect x="256" y="54" width="7" height="456" rx="3.5" fill="url(#chrome-rod)" />
+    <rect x="252" y="42" width="15" height="54" rx="5" fill="url(#grip-dark)" />
+    <rect x="254" y="128" width="11" height="10" rx="2" fill="#1f2521" />
+    <rect x="254" y="462" width="11" height="10" rx="2" fill="#1f2521" />
+
+    <!-- Barra 3 (Azul - Delantera) -->
+    <rect x="330" y="90" width="7" height="456" rx="3.5" fill="url(#chrome-rod)" />
+    <rect x="326" y="504" width="15" height="54" rx="5" fill="url(#grip-dark)" />
+    <rect x="328" y="128" width="11" height="10" rx="2" fill="#1f2521" />
+    <rect x="328" y="462" width="11" height="10" rx="2" fill="#1f2521" />
+
+    <!-- Barra 4 (Rojo - Delantera) -->
+    <rect x="463" y="54" width="7" height="456" rx="3.5" fill="url(#chrome-rod)" />
+    <rect x="459" y="42" width="15" height="54" rx="5" fill="url(#grip-dark)" />
+    <rect x="461" y="128" width="11" height="10" rx="2" fill="#1f2521" />
+    <rect x="461" y="462" width="11" height="10" rx="2" fill="#1f2521" />
+
+    <!-- Barra 5 (Azul - Defensa) -->
+    <rect x="537" y="90" width="7" height="456" rx="3.5" fill="url(#chrome-rod)" />
+    <rect x="533" y="504" width="15" height="54" rx="5" fill="url(#grip-dark)" />
+    <rect x="535" y="128" width="11" height="10" rx="2" fill="#1f2521" />
+    <rect x="535" y="462" width="11" height="10" rx="2" fill="#1f2521" />
+
+    <!-- Barra 6 (Azul - Arquero) -->
+    <rect x="607" y="90" width="7" height="456" rx="3.5" fill="url(#chrome-rod)" />
+    <rect x="603" y="504" width="15" height="54" rx="5" fill="url(#grip-dark)" />
+    <rect x="605" y="128" width="11" height="10" rx="2" fill="#1f2521" />
+    <rect x="605" y="462" width="11" height="10" rx="2" fill="#1f2521" />
+  </g>
+
+  <!-- Jugadores Equipo Rojo (hombros + cabeza + sombra en cancha) -->
+  <g>
+    <g transform="translate(189.5, 300)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#c9362b" stroke="#8f2119" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#8f2119" stroke-width="1" />
+    </g>
+    <g transform="translate(259.5, 224)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#c9362b" stroke="#8f2119" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#8f2119" stroke-width="1" />
+    </g>
+    <g transform="translate(259.5, 376)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#c9362b" stroke="#8f2119" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#8f2119" stroke-width="1" />
+    </g>
+    <g transform="translate(466.5, 204)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#c9362b" stroke="#8f2119" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#8f2119" stroke-width="1" />
+    </g>
+    <g transform="translate(466.5, 300)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#c9362b" stroke="#8f2119" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#8f2119" stroke-width="1" />
+    </g>
+    <g transform="translate(466.5, 396)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#c9362b" stroke="#8f2119" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#8f2119" stroke-width="1" />
+    </g>
+  </g>
+
+  <!-- Jugadores Equipo Azul -->
+  <g>
+    <g transform="translate(610.5, 300)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#1d4d8f" stroke="#12315c" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#12315c" stroke-width="1" />
+    </g>
+    <g transform="translate(540.5, 224)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#1d4d8f" stroke="#12315c" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#12315c" stroke-width="1" />
+    </g>
+    <g transform="translate(540.5, 376)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#1d4d8f" stroke="#12315c" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#12315c" stroke-width="1" />
+    </g>
+    <g transform="translate(333.5, 204)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#1d4d8f" stroke="#12315c" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#12315c" stroke-width="1" />
+    </g>
+    <g transform="translate(333.5, 300)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#1d4d8f" stroke="#12315c" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#12315c" stroke-width="1" />
+    </g>
+    <g transform="translate(333.5, 396)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0c2b18" opacity="0.32" />
+      <rect x="-8" y="-14" width="16" height="28" rx="6" fill="#1d4d8f" stroke="#12315c" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="6" fill="#f4d5b8" stroke="#12315c" stroke-width="1" />
+    </g>
+  </g>
+
+  <!-- Pelota blanca con brillo -->
+  <ellipse cx="403" cy="304" rx="10" ry="9" fill="#0b2816" opacity="0.35" />
+  <circle cx="400" cy="300" r="9.5" fill="#ffffff" stroke="#d3dcd6" stroke-width="1.2" />
+  <circle cx="397" cy="297" r="3" fill="#ffffff" opacity="0.9" />
 </svg>

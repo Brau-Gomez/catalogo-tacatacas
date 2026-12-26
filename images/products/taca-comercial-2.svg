@@ -1,34 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Comercial Reforzado detalle patas - Foto de referencia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Comercial Reforzado, vista lateral con niveladores metálicos">
   <defs>
-    <linearGradient id="bg-comercial-2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#eef2f5" />
-      <stop offset="100%" stop-color="#d9e2e8" />
+    <radialGradient id="studio-bg-com2" cx="50%" cy="48%" r="64%">
+      <stop offset="0%" stop-color="#f6f7f5" />
+      <stop offset="100%" stop-color="#dfe4e0" />
+    </radialGradient>
+    <linearGradient id="com-side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#323b37" />
+      <stop offset="100%" stop-color="#171d1a" />
+    </linearGradient>
+    <linearGradient id="alu-rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b4bfba" />
+      <stop offset="50%" stop-color="#eef3f0" />
+      <stop offset="100%" stop-color="#9aa6a0" />
+    </linearGradient>
+    <linearGradient id="leg-steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1b221f" />
+      <stop offset="50%" stop-color="#3a4540" />
+      <stop offset="100%" stop-color="#151a18" />
     </linearGradient>
   </defs>
-  <rect width="800" height="600" fill="url(#bg-comercial-2)" />
 
-  <!-- Vista detalle barras, topes y niveladores -->
-  <rect x="130" y="155" width="540" height="125" rx="10" fill="#1f2937" stroke="#9ca3af" stroke-width="4" />
-  <rect x="160" y="280" width="44" height="145" rx="4" fill="#374151" />
-  <rect x="596" y="280" width="44" height="145" rx="4" fill="#374151" />
-  <!-- Niveladores -->
-  <rect x="154" y="422" width="56" height="14" rx="4" fill="#9ca3af" />
-  <rect x="590" y="422" width="56" height="14" rx="4" fill="#9ca3af" />
-  <rect x="204" y="348" width="392" height="22" rx="4" fill="#4b5563" />
+  <rect width="800" height="600" fill="url(#studio-bg-com2)" />
 
-  <!-- Indicadores de barras reforzadas -->
+  <!-- Sombras en el suelo -->
+  <ellipse cx="400" cy="492" rx="312" ry="18" fill="#141c17" opacity="0.13" />
+  <ellipse cx="182" cy="490" rx="40" ry="8" fill="#141c17" opacity="0.2" />
+  <ellipse cx="618" cy="490" rx="40" ry="8" fill="#141c17" opacity="0.2" />
+
+  <!-- Patas traseras -->
+  <rect x="192" y="294" width="38" height="172" rx="3" fill="#181e1b" />
+  <rect x="570" y="294" width="38" height="172" rx="3" fill="#181e1b" />
+
+  <!-- Viga de refuerzo inferior -->
+  <rect x="194" y="380" width="412" height="24" rx="4" fill="#2c3531" stroke="#53605a" stroke-width="1.5" />
+
+  <!-- Patas delanteras cuadradas reforzadas -->
+  <rect x="158" y="294" width="48" height="170" rx="3" fill="url(#leg-steel)" stroke="#0f1412" stroke-width="1.5" />
+  <rect x="594" y="294" width="48" height="170" rx="3" fill="url(#leg-steel)" stroke="#0f1412" stroke-width="1.5" />
+
+  <!-- Niveladores metálicos roscados -->
   <g>
-    <rect x="220" y="195" width="360" height="12" rx="6" fill="#d1d5db" />
-    <rect x="205" y="190" width="34" height="22" rx="4" fill="#111827" />
-    <rect x="561" y="190" width="34" height="22" rx="4" fill="#111827" />
-    <circle cx="320" cy="201" r="14" fill="#f59e0b" />
-    <circle cx="480" cy="201" r="14" fill="#0ea5e9" />
+    <rect x="176" y="464" width="12" height="14" fill="url(#alu-rail)" />
+    <rect x="150" y="476" width="64" height="14" rx="4" fill="url(#alu-rail)" stroke="#7c8781" stroke-width="1.5" />
+    <rect x="154" y="486" width="56" height="5" rx="2" fill="#171d1a" />
+
+    <rect x="612" y="464" width="12" height="14" fill="url(#alu-rail)" />
+    <rect x="586" y="476" width="64" height="14" rx="4" fill="url(#alu-rail)" stroke="#7c8781" stroke-width="1.5" />
+    <rect x="590" y="486" width="56" height="5" rx="2" fill="#171d1a" />
   </g>
 
-  <!-- Etiqueta Foto de referencia -->
-  <rect x="572" y="34" width="184" height="34" rx="17" fill="#ffffff" opacity="0.92" />
-  <text x="664" y="56" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#4b5563">Foto de referencia</text>
+  <!-- Mueble lateral con rieles de aluminio superior e inferior -->
+  <rect x="114" y="160" width="572" height="138" rx="10" fill="url(#com-side)" stroke="#0f1412" stroke-width="2" />
+  <rect x="116" y="160" width="568" height="11" rx="4" fill="url(#alu-rail)" />
+  <rect x="116" y="287" width="568" height="11" rx="4" fill="url(#alu-rail)" />
 
-  <text x="400" y="510" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#111827">Taca-Taca Comercial Reforzado</text>
-  <text x="400" y="544" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#4b5563">Detalle lateral • Niveladores y topes reforzados</text>
+  <!-- Escuadras metálicas laterales -->
+  <rect x="114" y="160" width="14" height="138" rx="3" fill="url(#alu-rail)" />
+  <rect x="672" y="160" width="14" height="138" rx="3" fill="url(#alu-rail)" />
+
+  <!-- Rodamientos sellados sobredimensionados de las 6 barras -->
+  <g transform="translate(0, 212)">
+    <g transform="translate(196, 0)">
+      <circle r="20" fill="#101513" stroke="#b6c2bc" stroke-width="2.5" />
+      <circle r="11" fill="url(#alu-rail)" />
+      <circle r="5" fill="#1f2724" />
+    </g>
+    <g transform="translate(272, 0)">
+      <circle r="20" fill="#101513" stroke="#b6c2bc" stroke-width="2.5" />
+      <circle r="11" fill="url(#alu-rail)" />
+      <circle r="5" fill="#d97706" />
+    </g>
+    <g transform="translate(348, 0)">
+      <circle r="20" fill="#101513" stroke="#b6c2bc" stroke-width="2.5" />
+      <circle r="11" fill="url(#alu-rail)" />
+      <circle r="5" fill="#0284c7" />
+    </g>
+    <g transform="translate(452, 0)">
+      <circle r="20" fill="#101513" stroke="#b6c2bc" stroke-width="2.5" />
+      <circle r="11" fill="url(#alu-rail)" />
+      <circle r="5" fill="#d97706" />
+    </g>
+    <g transform="translate(528, 0)">
+      <circle r="20" fill="#101513" stroke="#b6c2bc" stroke-width="2.5" />
+      <circle r="11" fill="url(#alu-rail)" />
+      <circle r="5" fill="#0284c7" />
+    </g>
+    <g transform="translate(604, 0)">
+      <circle r="20" fill="#101513" stroke="#b6c2bc" stroke-width="2.5" />
+      <circle r="11" fill="url(#alu-rail)" />
+      <circle r="5" fill="#1f2724" />
+    </g>
+  </g>
+
+  <!-- Retorno de pelotas metálico -->
+  <rect x="350" y="248" width="100" height="30" rx="6" fill="#0d1210" stroke="#7d8882" stroke-width="1.5" />
+  <circle cx="384" cy="264" r="9" fill="#ffffff" />
+
+  <!-- Jugadores asomando arriba -->
+  <circle cx="272" cy="146" r="10" fill="#d97706" />
+  <circle cx="348" cy="146" r="10" fill="#0284c7" />
+  <circle cx="452" cy="146" r="10" fill="#d97706" />
+  <circle cx="528" cy="146" r="10" fill="#0284c7" />
 </svg>

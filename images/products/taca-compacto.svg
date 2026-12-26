@@ -1,46 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Compacto Infantil - Foto de referencia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Taca-Taca Compacto Infantil, vista superior">
   <defs>
-    <linearGradient id="bg-compacto" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#fdf6ec" />
-      <stop offset="100%" stop-color="#f5e6d0" />
+    <radialGradient id="studio-bg-comp" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#f7f8f5" />
+      <stop offset="100%" stop-color="#e5e8e1" />
+    </radialGradient>
+    <linearGradient id="maple-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#deb178" />
+      <stop offset="55%" stop-color="#c99352" />
+      <stop offset="100%" stop-color="#ad7738" />
     </linearGradient>
+    <linearGradient id="rod-comp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a2aca6" />
+      <stop offset="45%" stop-color="#f8fbf9" />
+      <stop offset="100%" stop-color="#848f89" />
+    </linearGradient>
+    <filter id="shadow-comp" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#141c17" flood-opacity="0.16" />
+    </filter>
+    <clipPath id="pitch-clip-comp">
+      <rect x="174" y="156" width="452" height="288" rx="16" />
+    </clipPath>
   </defs>
-  <rect width="800" height="600" fill="url(#bg-compacto)" />
 
-  <!-- Marco compacto (esquinas más redondeadas) -->
-  <rect x="145" y="115" width="510" height="300" rx="28" fill="#c27834" />
-  <rect x="167" y="137" width="466" height="256" rx="14" fill="#237a47" />
+  <rect width="800" height="600" fill="url(#studio-bg-comp)" />
 
-  <!-- Líneas de cancha -->
-  <rect x="180" y="150" width="440" height="230" rx="6" fill="none" stroke="#ecfdf5" stroke-width="3" opacity="0.85" />
-  <line x1="400" y1="150" x2="400" y2="380" stroke="#ecfdf5" stroke-width="3" opacity="0.85" />
-  <circle cx="400" cy="265" r="40" fill="none" stroke="#ecfdf5" stroke-width="3" opacity="0.85" />
-  <rect x="180" y="210" width="48" height="110" fill="none" stroke="#ecfdf5" stroke-width="3" opacity="0.85" />
-  <rect x="572" y="210" width="48" height="110" fill="none" stroke="#ecfdf5" stroke-width="3" opacity="0.85" />
-
-  <!-- 4 barras compactas -->
-  <g stroke="#e5e7eb" stroke-width="5" stroke-linecap="round">
-    <line x1="225" y1="98" x2="225" y2="432" />
-    <line x1="320" y1="98" x2="320" y2="432" />
-    <line x1="480" y1="98" x2="480" y2="432" />
-    <line x1="575" y1="98" x2="575" y2="432" />
+  <!-- Marco compacto con esquinas generosamente redondeadas -->
+  <g filter="url(#shadow-comp)">
+    <rect x="142" y="124" width="516" height="352" rx="34" fill="url(#maple-wood)" />
   </g>
-  <g fill="#ef4444">
-    <circle cx="225" cy="265" r="10" />
-    <circle cx="320" cy="215" r="10" />
-    <circle cx="320" cy="315" r="10" />
-  </g>
-  <g fill="#2563eb">
-    <circle cx="575" cy="265" r="10" />
-    <circle cx="480" cy="215" r="10" />
-    <circle cx="480" cy="315" r="10" />
-  </g>
-  <circle cx="400" cy="265" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2" />
+  <rect x="142" y="124" width="516" height="352" rx="34" fill="url(#maple-wood)" stroke="#9a672d" stroke-width="2.5" />
 
-  <!-- Etiqueta Foto de referencia -->
-  <rect x="572" y="34" width="184" height="34" rx="17" fill="#ffffff" opacity="0.92" />
-  <text x="664" y="56" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#785e43">Foto de referencia</text>
+  <!-- Arcos suaves -->
+  <rect x="150" y="244" width="24" height="112" rx="6" fill="#3b2610" />
+  <rect x="626" y="244" width="24" height="112" rx="6" fill="#3b2610" />
 
-  <text x="400" y="510" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#2c2116">Taca-Taca Compacto Infantil</text>
-  <text x="400" y="544" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#785e43">Formato liviano • Ideal para espacios reducidos</text>
+  <!-- Cancha luminosa -->
+  <g clip-path="url(#pitch-clip-comp)">
+    <rect x="174" y="156" width="452" height="288" fill="#1e7543" />
+    <g fill="#22824b">
+      <rect x="174" y="156" width="56.5" height="288" />
+      <rect x="287" y="156" width="56.5" height="288" />
+      <rect x="400" y="156" width="56.5" height="288" />
+      <rect x="513" y="156" width="56.5" height="288" />
+    </g>
+    <g fill="none" stroke="#eefaf2" stroke-width="2.5" opacity="0.92">
+      <rect x="190" y="172" width="420" height="256" rx="8" />
+      <line x1="400" y1="172" x2="400" y2="428" />
+      <circle cx="400" cy="300" r="40" />
+      <rect x="190" y="232" width="54" height="136" />
+      <rect x="556" y="232" width="54" height="136" />
+    </g>
+    <circle cx="400" cy="300" r="4" fill="#eefaf2" />
+  </g>
+
+  <!-- 4 barras compactas con puntas cubiertas de seguridad y puños suaves -->
+  <g>
+    <!-- Barra 1 -->
+    <rect x="234" y="76" width="7" height="422" rx="3.5" fill="url(#rod-comp)" />
+    <rect x="228" y="64" width="19" height="48" rx="9.5" fill="#232c27" />
+    <rect x="231" y="490" width="13" height="14" rx="6.5" fill="#dc2626" />
+
+    <!-- Barra 2 -->
+    <rect x="330" y="76" width="7" height="422" rx="3.5" fill="url(#rod-comp)" />
+    <rect x="324" y="64" width="19" height="48" rx="9.5" fill="#232c27" />
+    <rect x="327" y="490" width="13" height="14" rx="6.5" fill="#dc2626" />
+
+    <!-- Barra 3 -->
+    <rect x="463" y="102" width="7" height="422" rx="3.5" fill="url(#rod-comp)" />
+    <rect x="457" y="488" width="19" height="48" rx="9.5" fill="#232c27" />
+    <rect x="460" y="96" width="13" height="14" rx="6.5" fill="#2563eb" />
+
+    <!-- Barra 4 -->
+    <rect x="559" y="102" width="7" height="422" rx="3.5" fill="url(#rod-comp)" />
+    <rect x="553" y="488" width="19" height="48" rx="9.5" fill="#232c27" />
+    <rect x="556" y="96" width="13" height="14" rx="6.5" fill="#2563eb" />
+  </g>
+
+  <!-- Jugadores livianos de alto impacto -->
+  <g>
+    <g transform="translate(237.5, 300)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0d331d" opacity="0.28" />
+      <rect x="-8" y="-14" width="16" height="28" rx="7" fill="#ef4444" stroke="#991b1b" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#fae2cb" />
+    </g>
+    <g transform="translate(333.5, 232)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0d331d" opacity="0.28" />
+      <rect x="-8" y="-14" width="16" height="28" rx="7" fill="#ef4444" stroke="#991b1b" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#fae2cb" />
+    </g>
+    <g transform="translate(333.5, 368)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0d331d" opacity="0.28" />
+      <rect x="-8" y="-14" width="16" height="28" rx="7" fill="#ef4444" stroke="#991b1b" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#fae2cb" />
+    </g>
+  </g>
+
+  <g>
+    <g transform="translate(562.5, 300)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0d331d" opacity="0.28" />
+      <rect x="-8" y="-14" width="16" height="28" rx="7" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#fae2cb" />
+    </g>
+    <g transform="translate(466.5, 232)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0d331d" opacity="0.28" />
+      <rect x="-8" y="-14" width="16" height="28" rx="7" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#fae2cb" />
+    </g>
+    <g transform="translate(466.5, 368)">
+      <ellipse cx="4" cy="5" rx="11" ry="15" fill="#0d331d" opacity="0.28" />
+      <rect x="-8" y="-14" width="16" height="28" rx="7" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="5.5" fill="#fae2cb" />
+    </g>
+  </g>
+
+  <!-- Pelota -->
+  <ellipse cx="403" cy="304" rx="9" ry="8.5" fill="#0b2e19" opacity="0.3" />
+  <circle cx="400" cy="300" r="9" fill="#ffffff" stroke="#d0d9d3" stroke-width="1.2" />
 </svg>
